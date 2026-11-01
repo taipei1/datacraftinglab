@@ -1,1 +1,14 @@
-_tmp/
+# Python
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# dbt build artefacts
+**/target/
+**/logs/
+**/.user.yml
+
+# Generated submission archives
+week-11/*.zip
+semester-project/*.zip

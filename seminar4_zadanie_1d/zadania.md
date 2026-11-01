@@ -1,9 +1,5 @@
 # Seminár 4 – Zadanie 1d (window functions, databáza superstore)
 
-Zdroj: UKF Moodle, pokus o test `attempt=566144&cmid=289627`.
-URL: https://edu.ukf.sk/mod/quiz/attempt.php?attempt=566144&cmid=289627
-Uložené: 2026-10-18. Strán spolu: 9.
-
 ---
 
 ## Strana 1 / 9 — Otázka 1

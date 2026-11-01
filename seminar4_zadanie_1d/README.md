@@ -1,0 +1,16 @@
+# Seminár 4 — Zadanie 1d (window functions, databáza superstore)
+
+## Obsah
+
+- `zadania.md` — znenie testu a zadané odpovede.
+- `../02_window_functions.sql` — SQL riešenie všetkých 8 úloh
+  (`ROW_NUMBER`, `RANK`/`DENSE_RANK`, `NTILE`, `LAG`/`LEAD`, `SUM OVER`).
+
+## Spustenie
+
+Skript predpokladá existujúcu databázu `superstore` s tabuľkami
+`customers`, `orders` a `products` (vytvorené v predchádzajúcich cvičeniach):
+
+```bash
+psql -h localhost -U postgres -d superstore -f 02_window_functions.sql
+```

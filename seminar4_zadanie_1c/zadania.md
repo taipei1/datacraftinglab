@@ -1,9 +1,5 @@
 # Seminár 4 – Zadanie 1c (window functions, databáza retail)
 
-Zdroj: UKF Moodle, pokus o test `attempt=566143&cmid=289628`.
-URL: https://edu.ukf.sk/mod/quiz/attempt.php?attempt=566143&cmid=289628
-Uložené: 2026-10-18. Strán spolu: 17.
-
 ---
 
 ## Strana 1 / 17 — Informácia
