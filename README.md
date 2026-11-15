@@ -4,7 +4,7 @@
 **Профиль:** research  
 **Категория:** study  
 
-Repozitár k predmetu Databázové technológie (FPVaI/KI/DT/22) — 1. týždeň.
+Repozitár k predmetu Databázové technológie (FPVaI/KI/DT/22) — týždne 1–8.
 
 ## Vetva week-01
 
