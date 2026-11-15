@@ -1,5 +1,9 @@
 # Datacraftinglab
 
+**Статус:** active  
+**Профиль:** research  
+**Категория:** study  
+
 Repozitár k predmetu Databázové technológie (FPVaI/KI/DT/22) — 1. týždeň.
 
 ## Vetva week-01
@@ -83,3 +87,24 @@ week-05
 - `error_handling.ipynb` — bezpečné načítanie, audit datasetu, validačné pravidlá pre
   OrderID, kategórie, čísla, dátumy a telefónne čísla, validačný report, oddelenie
   čistých a zamietnutých záznamov.
+
+## Vetva week-08
+
+Obsahuje notebooky a dátové súbory k cvičeniam 8. týždňa (batch a streaming spracovanie dát):
+
+```
+week-08
+│
+├── batch_streaming.ipynb          úlohy 1–8 nad MovieLens
+├── batch_streaming_orders.ipynb   úlohy 1–8 nad objednávkami Northwind
+│
+├── ratings.csv                    zdrojové dáta MovieLens (1 000 209 hodnotení)
+└── orders.csv                     zdrojové dáta Northwind (196 objednávok)
+```
+
+- `batch_streaming.ipynb` — časová distribúcia ratingov, rozdelenie na historickú časť
+  a nové udalosti (`CUTOFF = 2001-01-01`), uloženie do PostgreSQL, batch metrika,
+  simulácia micro-batch a event streamingu, grafy a porovnanie času prvého výsledku.
+- `batch_streaming_orders.ipynb` — rovnaké kroky samostatne nad `orders.csv`:
+  podiel objednávok dopravcu 3, spoločná vzorka 44 objednávok, simulácia oboch
+  prístupov a porovnanie s batch výsledkom.
