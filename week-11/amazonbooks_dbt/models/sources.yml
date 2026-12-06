@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: bronze
+    schema: bronze
+    description: Surové CSV dáta AmazonBooks načítané pomocou \COPY.
+    tables:
+      - name: books
+      - name: users
+      - name: ratings
+      - name: occupations
+      - name: education_levels

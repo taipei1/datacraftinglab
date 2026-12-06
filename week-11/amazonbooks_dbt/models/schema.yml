@@ -1,0 +1,85 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: Kalendárna dimenzia (SCD Type 0).
+    columns:
+      - name: date_id
+        tests: [not_null, unique]
+      - name: full_date
+        tests: [not_null]
+      - name: is_weekend
+        tests:
+          - not_null
+          - accepted_values:
+              values: [true, false]
+
+  - name: dim_book
+    description: Knižná dimenzia (SCD Type 1).
+    columns:
+      - name: isbn
+        tests: [not_null, unique]
+      - name: title
+        tests: [not_null]
+      - name: publisher
+        tests: [not_null]
+      - name: release_decade
+        tests: [not_null]
+
+  - name: dim_user
+    description: Aktuálna verzia používateľa (SCD Type 2).
+    columns:
+      - name: user_id
+        tests: [not_null, unique]
+      - name: full_name
+        tests: [not_null]
+      - name: age
+        tests: [not_null]
+      - name: age_group
+        tests: [not_null]
+      - name: gender
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["Male", "Female"]
+      - name: occupation_name
+        tests: [not_null]
+      - name: education_name
+        tests: [not_null]
+
+  - name: dim_user_history
+    description: Celá história používateľských atribútov (SCD Type 2).
+    columns:
+      - name: user_id
+        tests: [not_null]
+      - name: is_current
+        tests: [not_null]
+
+  - name: fact_rating
+    description: Faktová tabuľka na úrovni jedného hodnotenia knihy.
+    columns:
+      - name: rating_id
+        tests: [not_null, unique]
+      - name: date_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_id
+      - name: user_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_user')
+              field: user_id
+      - name: isbn
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_book')
+              field: isbn
+      - name: rating
+        tests:
+          - not_null
+          - accepted_values:
+              values: [1, 2, 3, 4, 5]

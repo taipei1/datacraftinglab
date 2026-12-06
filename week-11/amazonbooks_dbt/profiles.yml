@@ -1,0 +1,12 @@
+amazonbooks_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: postgres
+      password: "{{ env_var('DBT_PASSWORD', 'postgres') }}"
+      dbname: amazonbooks_project
+      schema: dbt
+      threads: 4
