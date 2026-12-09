@@ -8,7 +8,6 @@
 - `zadania.md` — plné znenie testu a zadané odpovede.
 - `../02_window_functions.sql` — SQL riešenie všetkých 8 úloh
   (`ROW_NUMBER`, `RANK`/`DENSE_RANK`, `NTILE`, `LAG`/`LEAD`, `SUM OVER`).
-- `../customers.csv`, `../orders.csv`, `../products.csv` — zdrojové tabuľky.
 
 ## Ako spustiť
 

@@ -29,7 +29,7 @@
 | 2 | Семинар 3 — 1a | VIEW, индексы, процедуры | [`zadania.md`](seminar3_zadanie_1a/zadania.md) | ответы и SQL внутри `zadania.md` | `3b2d47d` | тест выполнен 11.10.2026 |
 | 3 | Семинар 3 — 1b | CTE, window functions, `WITH RECURSIVE` | [`zadania.md`](seminar3_zadanie_1b/zadania.md) | ответы и SQL внутри `zadania.md` | `3b2d47d` | тест выполнен 11.10.2026 |
 | 4 | Семинар 4 — 1c | Window functions, retail | [`zadania.md`](seminar4_zadanie_1c/zadania.md) | [`01_window_functions_retail.sql`](01_window_functions_retail.sql) + `online_retail.csv` | `ace2a3c` | тест выполнен 18.10.2026 |
-| 5 | Семинар 4 — 1d | Window functions, superstore | [`zadania.md`](seminar4_zadanie_1d/zadania.md) | [`02_window_functions.sql`](02_window_functions.sql) + `customers.csv`, `orders.csv`, `products.csv` | `ace2a3c` | тест выполнен 18.10.2026 |
+| 5 | Семинар 4 — 1d | Window functions, superstore | [`zadania.md`](seminar4_zadanie_1d/zadania.md) | [`02_window_functions.sql`](02_window_functions.sql); таблицы superstore из предыдущих занятий | `ace2a3c` | тест выполнен 18.10.2026 |
 | 6 | Семинар 5 — 1a | Файлы: CSV, XLSX, Parquet | [`zadania.md`](seminar5_zadanie_1a/zadania.md) | [`file_handling.ipynb`](file_handling.ipynb) + входы/выходы в корне | `60edbd1`, `8df2c51`, `6ec84f7` | готово |
 | 7 | Семинар 5 — 1b | Валидация данных и ошибки | [`zadania.md`](seminar5_zadanie_1b/zadania.md) | [`error_handling.ipynb`](error_handling.ipynb) + `sales_data_*`, `validation_report.csv` | `60edbd1`, `8df2c51`, `6ec84f7` | готово |
 | 8 | Семинар 6 — 1a | MovieLens, звезда | [`README`](seminar6_zadanie_1a/README.md) | `movielens_ddl.sql`, `movielens_erd.png`, zip | `9f67966` | сдано 01.11.2026 |
@@ -37,8 +37,8 @@
 | 10 | Семинар 6 — 1c | Northwind, звезда | [`README`](seminar6_zadanie_1c/README.md) | `northwind_ddl.sql`, `northwind_erd.png`, zip | `9f67966` | сдано 01.11.2026 |
 | 11 | Семинар 7 — 1d | Northwind, снежинка | [`README`](seminar7_zadanie_1d/README.md) | `northwind_snowflake_ddl.sql`, ERD, zip | `798eb39` | готово |
 | 12 | Семинар 7 — 1e | Pagila, снежинка | [`README`](seminar7_zadanie_1e/README.md) | `pagila_snowflake_ddl.sql`, ERD, zip | `798eb39` | готово |
-| 13 | Семинар 8 — 1a | Batch / streaming, MovieLens | [`README`](week-08/README.md) | [`batch_streaming.ipynb`](batch_streaming.ipynb) + `ratings.csv` | `c9084ac` | сдано 15.11.2026 |
-| 14 | Семинар 8 — 1b | Batch / streaming, Northwind | [`README`](week-08/README.md) | [`batch_streaming_orders.ipynb`](batch_streaming_orders.ipynb) + `orders.csv` | `c9084ac` | сдано 15.11.2026 |
+| 13 | Семинар 8 — MovieLens | Batch / streaming | [`README`](week-08/README.md) | [`batch_streaming.ipynb`](batch_streaming.ipynb) + `ratings.csv` | `c9084ac` | сдано 15.11.2026 |
+| 14 | Семинар 8 — Northwind | Batch / streaming, orders | [`README`](week-08/README.md) | [`batch_streaming_orders.ipynb`](batch_streaming_orders.ipynb) + `orders.csv` | `c9084ac` | сдано 15.11.2026 |
 | 15 | Семинар 9 — 1a | ELT MovieLens, bronze/silver/gold | [`README`](week-09/README.md) | `week-09/1_ingestion.sql`, `2_staging.sql`, `3_transform.sql` | `aabaa85` | сдано 29.11.2026 |
 | 16 | Семинар 9 — 1b | ELT Northwind | [`README`](week-09/README.md) | `week-09/1nw_ingestion.sql`, `2nw_staging.sql`, `3nw_transform.sql` | `aabaa85` | сдано 29.11.2026 |
 | 17 | Семинар 10 — 1c | dbt MovieLens | [`README`](week-10/README.md) | [`week-10/movielens_dbt/`](week-10/movielens_dbt/) | `787dce8` | сдано 29.11.2026 |
@@ -116,8 +116,9 @@
 - `week-06/`, `week-09/data/` — исходные CSV для ELT и dbt.
 - `ratings.csv` (1 000 209 строк), `online_retail.csv` (92 822 строки) — данные
   для семинаров 4 и 8.
-- Сырые HTML/JSON-дампы Moodle (`data/moodle/`, `raw_html/`) в git не входят:
-  они дублируют `zadania.md` и содержат персональные данные/сессионный ключ.
+- Сырые HTML/JSON-дампы Moodle (`data/moodle/`, `raw_html/`) не входят в
+  `main`: они дублируют `zadania.md` и содержат персональные данные/сессионный
+  ключ. В старых ветках `raw_html/` ещё остаётся как история.
 
 ## Семестровый проект
 
