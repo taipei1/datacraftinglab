@@ -1,5 +1,8 @@
 # Week 09 — manuálny ELT (Seminár 9)
 
+**Stav:** 1a — test ukončený 29. 11. 2026, čaká na hodnotenie; 1b — odoslané
+na hodnotenie. **Commit:** `aabaa85`.
+
 Dve pipelines v jednej vetve:
 
 | Úloha | Databáza | Skripty | Poznámka |
