@@ -45,3 +45,8 @@ Vychádzalo sa zo 3NF schémy Pagila z Moodle: `actor`, `film_actor`, `film`,
 `film_actor` nie sú súčasťou DWH návrhu, pretože pre analýzu predaja
 (nájmu) nie sú potrebné; ich doplnenie by bolo možné cez ďalšiu bridge
 tabuľku `bridge_film_actor` a `dim_actor`.
+
+## Stav a commit
+
+- Vypracované; výsledok nie je v repozitári.
+- Commit `798eb39` — Add seminar 7 snowflake schemas for Northwind and Pagila.

@@ -34,3 +34,8 @@ Vychádzalo sa zo zjednodušenej 3NF schémy Northwind z Moodle
 `orders`, `orderdetails`). Ceny a zľavy sú vo faktovej tabuľke preto, lebo
 `OrderDetails` v Northwind ich bežne obsahuje a pre analytiku predaja sú
 potrebné.
+
+## Stav a commit
+
+- Vypracované; výsledok nie je v repozitári.
+- Commit `798eb39` — Add seminar 7 snowflake schemas for Northwind and Pagila.
