@@ -119,3 +119,8 @@ Podľa Inmona/Kimballa je to **predmetovo orientované, integrované, časovo va
   `dim_inventory → dim_film → dim_language`, `dim_inventory → dim_store`.
 - **Bridge:** `bridge_film_category` pre M:N film – kategória.
 - **Súbory:** `seminar7_zadanie_1e/` – ERD PNG, DDL a ZIP na odovzdanie.
+
+## Commity
+
+- `9f67966` — seminár 6: MovieLens, Chinook, Northwind (1a, 1b, 1c).
+- `798eb39` — seminár 7: Northwind a Pagila (1d, 1e).
