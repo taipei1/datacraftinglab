@@ -11,3 +11,8 @@
 - `chinook_erd.png`
 - `chinook_ddl.sql`
 - `seminar6_1b_chinook.zip`
+
+## Stav a commit
+
+- Odovzdané v Moodle 1. 11. 2026.
+- Commit `9f67966` — Seminar 6: dimensional models for MovieLens, Chinook and Northwind.

@@ -20,3 +20,8 @@
 5. **b, c** – uzavretie starého riadku + vloženie nového; platnosť cez `start_date`/`end_date`.
 6. **b** – ak kľúč existuje, aktualizuje sa, inak sa vloží nový záznam.
 7. **Nepravda** – SCD3 uchováva len aktuálnu a predošlú hodnotu, nie plnú históriu.
+
+## Stav a commit
+
+- Odovzdané v Moodle 1. 11. 2026.
+- Commit `9f67966` — Seminar 6: dimensional models for MovieLens, Chinook and Northwind.
