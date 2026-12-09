@@ -1,2 +1,16 @@
 _tmp/
 .venv/
+
+# Raw Moodle scrapes (contain personal data and an expired sesskey)
+data/moodle/
+raw_html/
+
+# dbt build artefacts
+week-10/*/target/
+week-10/*/logs/
+week-10/*/.user.yml
+
+# Local Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store
