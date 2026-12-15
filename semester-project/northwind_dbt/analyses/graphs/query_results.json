@@ -1,0 +1,335 @@
+{
+  "revenue_by_month": [
+    [
+      "1996-07-01",
+      22,
+      1462,
+      "37779.85"
+    ],
+    [
+      "1996-08-01",
+      25,
+      1322,
+      "33285.49"
+    ],
+    [
+      "1996-09-01",
+      23,
+      1124,
+      "34565.60"
+    ],
+    [
+      "1996-10-01",
+      26,
+      1738,
+      "51528.69"
+    ],
+    [
+      "1996-11-01",
+      25,
+      1735,
+      "62163.99"
+    ],
+    [
+      "1996-12-01",
+      31,
+      2200,
+      "63721.23"
+    ],
+    [
+      "1997-01-01",
+      33,
+      2401,
+      "83400.47"
+    ],
+    [
+      "1997-02-01",
+      11,
+      761,
+      "19978.91"
+    ]
+  ],
+  "top_products": [
+    [
+      "Côte de Blaye",
+      "Beverages",
+      239,
+      "62976.50"
+    ],
+    [
+      "Thüringer Rostbratwurst",
+      "Meat/Poultry",
+      168,
+      "20796.72"
+    ],
+    [
+      "Raclette Courdavault",
+      "Dairy Products",
+      346,
+      "19030.00"
+    ],
+    [
+      "Tarte au sucre",
+      "Confections",
+      325,
+      "16022.50"
+    ],
+    [
+      "Camembert Pierrot",
+      "Dairy Products",
+      430,
+      "14620.00"
+    ],
+    [
+      "Alice Mutton",
+      "Meat/Poultry",
+      331,
+      "12909.00"
+    ],
+    [
+      "Gnocchi di nonna Alice",
+      "Grains/Cereals",
+      269,
+      "10222.00"
+    ],
+    [
+      "Mozzarella di Giovanni",
+      "Dairy Products",
+      270,
+      "9396.00"
+    ],
+    [
+      "Vegie-spread",
+      "Condiments",
+      209,
+      "9175.10"
+    ],
+    [
+      "Manjimup Dried Apples",
+      "Produce",
+      163,
+      "8639.00"
+    ]
+  ],
+  "revenue_by_country": [
+    [
+      "USA",
+      29,
+      "69611.75"
+    ],
+    [
+      "Austria",
+      13,
+      "51671.96"
+    ],
+    [
+      "Germany",
+      25,
+      "47241.82"
+    ],
+    [
+      "Brazil",
+      19,
+      "40215.25"
+    ],
+    [
+      "Canada",
+      9,
+      "31326.35"
+    ],
+    [
+      "France",
+      18,
+      "29549.15"
+    ],
+    [
+      "Denmark",
+      4,
+      "17870.85"
+    ],
+    [
+      "UK",
+      12,
+      "16695.79"
+    ],
+    [
+      "Ireland",
+      6,
+      "15391.02"
+    ],
+    [
+      "Venezuela",
+      9,
+      "13556.28"
+    ]
+  ],
+  "top_customers": [
+    [
+      "Ernst Handel",
+      "Austria",
+      10,
+      1418,
+      "35631.21"
+    ],
+    [
+      "Mère Paillarde",
+      "Canada",
+      5,
+      422,
+      "23362.60"
+    ],
+    [
+      "Save-a-lot Markets",
+      "USA",
+      4,
+      775,
+      "22500.06"
+    ],
+    [
+      "Rattlesnake Canyon Grocery",
+      "USA",
+      7,
+      573,
+      "18421.42"
+    ],
+    [
+      "QUICK-Stop",
+      "Germany",
+      7,
+      839,
+      "18178.80"
+    ],
+    [
+      "Queen Cozinha",
+      "Brazil",
+      2,
+      253,
+      "17880.60"
+    ],
+    [
+      "Piccolo und mehr",
+      "Austria",
+      3,
+      147,
+      "16040.75"
+    ],
+    [
+      "Hungry Owl All-Night Grocers",
+      "Ireland",
+      6,
+      565,
+      "15391.02"
+    ],
+    [
+      "Blondel père et fils",
+      "France",
+      4,
+      367,
+      "15253.75"
+    ],
+    [
+      "Simons bistro",
+      "Denmark",
+      2,
+      140,
+      "14619.00"
+    ]
+  ],
+  "revenue_by_category": [
+    [
+      "Beverages",
+      80,
+      2289,
+      "99464.50"
+    ],
+    [
+      "Dairy Products",
+      76,
+      2601,
+      "69921.00"
+    ],
+    [
+      "Confections",
+      78,
+      2110,
+      "54909.16"
+    ],
+    [
+      "Meat/Poultry",
+      48,
+      1288,
+      "51676.52"
+    ],
+    [
+      "Condiments",
+      41,
+      1383,
+      "35071.60"
+    ],
+    [
+      "Seafood",
+      60,
+      1445,
+      "29652.30"
+    ],
+    [
+      "Produce",
+      32,
+      715,
+      "23401.40"
+    ],
+    [
+      "Grains/Cereals",
+      38,
+      912,
+      "22327.75"
+    ]
+  ],
+  "employee_sales": [
+    [
+      "Margaret Peacock",
+      40,
+      "105696.50"
+    ],
+    [
+      "Nancy Davolio",
+      29,
+      "57690.39"
+    ],
+    [
+      "Janet Leverling",
+      31,
+      "42838.35"
+    ],
+    [
+      "Robert King",
+      14,
+      "39772.30"
+    ],
+    [
+      "Laura Callahan",
+      27,
+      "39309.38"
+    ],
+    [
+      "Andrew Fuller",
+      20,
+      "32503.16"
+    ],
+    [
+      "Steven Buchanan",
+      11,
+      "27480.80"
+    ],
+    [
+      "Michael Suyama",
+      18,
+      "25399.25"
+    ],
+    [
+      "Anne Dodsworth",
+      6,
+      "15734.10"
+    ]
+  ]
+}

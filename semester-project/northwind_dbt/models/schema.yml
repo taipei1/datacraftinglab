@@ -1,0 +1,103 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: Kalendárna dimenzia (SCD Type 0).
+    columns:
+      - name: date_id
+        tests: [not_null, unique]
+      - name: full_date
+        tests: [not_null]
+      - name: is_weekend
+        tests:
+          - not_null
+          - accepted_values:
+              values: [true, false]
+
+  - name: dim_customer
+    description: Aktuálna verzia zákazníka (SCD Type 2, riadok bez dbt_valid_to).
+    columns:
+      - name: customer_id
+        tests: [not_null, unique]
+      - name: customer_name
+        tests: [not_null]
+      - name: country
+        tests: [not_null]
+
+  - name: dim_customer_history
+    description: Celá história zmien zákazníka (SCD Type 2).
+    columns:
+      - name: customer_id
+        tests: [not_null]
+      - name: is_current
+        tests: [not_null]
+
+  - name: dim_product
+    description: Produktová dimenzia (SCD Type 1).
+    columns:
+      - name: product_id
+        tests: [not_null, unique]
+      - name: product_name
+        tests: [not_null]
+      - name: category_name
+        tests: [not_null]
+      - name: supplier_name
+        tests: [not_null]
+
+  - name: dim_employee
+    description: Dimenzia zamestnanca (SCD Type 1).
+    columns:
+      - name: employee_id
+        tests: [not_null, unique]
+      - name: full_name
+        tests: [not_null]
+
+  - name: dim_shipper
+    description: Dimenzia dopravcu (SCD Type 1).
+    columns:
+      - name: shipper_id
+        tests: [not_null, unique]
+      - name: shipper_name
+        tests: [not_null]
+
+  - name: fact_order_line
+    description: Faktová tabuľka na úrovni položky objednávky.
+    columns:
+      - name: order_detail_id
+        tests: [not_null, unique]
+      - name: order_id
+        tests: [not_null]
+      - name: date_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_id
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_customer')
+              field: customer_id
+      - name: product_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_product')
+              field: product_id
+      - name: employee_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_employee')
+              field: employee_id
+      - name: shipper_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_shipper')
+              field: shipper_id
+      - name: quantity
+        tests: [not_null]
+      - name: line_amount
+        tests: [not_null]
